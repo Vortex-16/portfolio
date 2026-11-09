@@ -300,8 +300,8 @@ const ResponsiveNavigation = () => {
               rel="noopener noreferrer"
               title="Vikash's 2nd Portfolio — Best Scroll Effect Portfolio"
               className={`group flex items-center gap-2 px-3 py-1.5 rounded-full backdrop-blur-md border shadow-lg transition-all duration-300 ${isDark
-                  ? 'bg-gradient-to-r from-purple-950/60 to-indigo-950/60 border-purple-500/30 hover:border-purple-400/60 text-purple-200 hover:text-white shadow-purple-950/30'
-                  : 'bg-gradient-to-r from-purple-50 to-indigo-50 border-purple-200 hover:border-purple-400 text-purple-700 hover:text-purple-900 shadow-purple-100'
+                ? 'bg-gradient-to-r from-purple-950/60 to-indigo-950/60 border-purple-500/30 hover:border-purple-400/60 text-purple-200 hover:text-white shadow-purple-950/30'
+                : 'bg-gradient-to-r from-purple-50 to-indigo-50 border-purple-200 hover:border-purple-400 text-purple-700 hover:text-purple-900 shadow-purple-100'
                 }`}
               whileHover={{ scale: 1.05, y: -1 }}
               whileTap={{ scale: 0.95 }}
@@ -311,7 +311,7 @@ const ResponsiveNavigation = () => {
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-purple-500"></span>
               </span>
               <Sparkles className="w-3.5 h-3.5 text-purple-400 group-hover:rotate-12 transition-transform duration-300" aria-hidden="true" />
-              <span className="text-xs font-bold tracking-wide">FAIRY</span>
+              <span className="text-xs font-bold tracking-wide">VORTEX</span>
               <span className="text-[10px] uppercase font-semibold px-1.5 py-0.2 rounded bg-purple-500/20 text-purple-300 border border-purple-500/30 hidden xl:inline-block">
                 v2
               </span>
@@ -333,12 +333,12 @@ const ResponsiveNavigation = () => {
               rel="noopener noreferrer"
               title="Vikash's 2nd Portfolio — Best Scroll Effect Portfolio"
               className={`flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-semibold border backdrop-blur-md transition-colors ${isDark
-                  ? 'bg-purple-950/60 border-purple-500/30 text-purple-300'
-                  : 'bg-purple-50 border-purple-200 text-purple-700'
+                ? 'bg-purple-950/60 border-purple-500/30 text-purple-300'
+                : 'bg-purple-50 border-purple-200 text-purple-700'
                 }`}
             >
               <Sparkles className="w-2.5 h-2.5 text-purple-400" aria-hidden="true" />
-              <span>Fairy</span>
+              <span>Vortex</span>
               <FaExternalLinkAlt className="text-[8px] opacity-70" aria-hidden="true" />
             </a>
           </div>
