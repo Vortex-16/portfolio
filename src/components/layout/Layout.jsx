@@ -1,5 +1,5 @@
 import { Outlet, useLocation } from 'react-router-dom';
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { useTheme } from '../../hooks/useTheme';
 import useLenis from '../../hooks/useLenis';
 import ScrollProgress from '../ui/ScrollProgress';
@@ -10,9 +10,11 @@ import KeyboardShortcuts from '../ui/KeyboardShortcuts';
 import ThemeToggle from '../ui/ThemeToggle';
 import ResponsiveNavigation from '../ui/ResponsiveNavigation';
 import AskVikash from '../ui/AskVikash';
+import { PrivacyModal, PrivacyBanner } from '../ui/PrivacyModal';
 
 const Layout = () => {
   const { isDark, brightness } = useTheme();
+  const [isPrivacyOpen, setIsPrivacyOpen] = useState(false);
   const location = useLocation();
   const lenisRef = useLenis();
 
@@ -61,6 +63,10 @@ const Layout = () => {
       </main>
 
       <AskVikash />
+
+      {/* Privacy Notice Banner & Modal */}
+      <PrivacyBanner onOpenPolicy={() => setIsPrivacyOpen(true)} />
+      <PrivacyModal isOpen={isPrivacyOpen} onClose={() => setIsPrivacyOpen(false)} />
 
       {/* Screen-brightness dimmer — driven by the Control Centre slider.
           A pointer-events-none overlay (instead of a CSS filter on <html>,

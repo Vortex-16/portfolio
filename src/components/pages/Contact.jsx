@@ -3,6 +3,7 @@ import { useRef, useState } from 'react';
 import { FaGithub, FaLinkedin, FaInstagram, FaEnvelope, FaPhone, FaMapMarkerAlt, FaPaperPlane, FaCheckCircle, FaExclamationCircle } from 'react-icons/fa';
 import { useTheme } from '../../hooks/useTheme';
 import { sendEmail, validateEmailData } from '../../utils/email.js';
+import { PrivacyModal } from '../ui/PrivacyModal';
 
 const Contact = () => {
   const ref = useRef(null);
@@ -17,6 +18,7 @@ const Contact = () => {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitStatus, setSubmitStatus] = useState(null);
   const [submitMessage, setSubmitMessage] = useState('');
+  const [isPrivacyOpen, setIsPrivacyOpen] = useState(false);
 
   const containerVariants = {
     hidden: { opacity: 0 },
@@ -407,13 +409,24 @@ const Contact = () => {
 
           {/* Footer */}
           <motion.div
-            className="mt-12 md:mt-16 pt-6 md:pt-8 border-t border-white/20 text-center"
+            className="mt-12 md:mt-16 pt-6 md:pt-8 border-t border-white/20 text-center space-y-2"
             variants={itemVariants}
           >
             <p className="font-monorama text-sm md:text-base text-white/60">
               Made with 💻 by Vikash Gupta • © 2026
             </p>
+            <div className="flex items-center justify-center gap-2 text-xs font-mono text-white/50">
+              <button
+                type="button"
+                onClick={() => setIsPrivacyOpen(true)}
+                className="hover:text-emerald-400 hover:underline transition-colors"
+              >
+                Privacy & Data Policy (DPDP / Clarity)
+              </button>
+            </div>
           </motion.div>
+
+          <PrivacyModal isOpen={isPrivacyOpen} onClose={() => setIsPrivacyOpen(false)} />
         </motion.div>
       </div>
     </section>
