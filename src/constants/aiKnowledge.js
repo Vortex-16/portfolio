@@ -151,6 +151,20 @@ export const MAJOR_PROJECTS = [
     tech: ["React", "Tailwind CSS", "Vercel"]
   },
   {
+    id: "civicbridge",
+    name: "CIVICBRIDGE",
+    tagline: "Multilingual CivicTech PWA with local-first OCR & PII redaction (1st Runner-Up @ IE(I) MakeItHappen 2026)",
+    description: "Helps Indian citizens understand public services in English, Bengali, and Hindi, scan documents locally with Tesseract.js/pdfjs-dist with PII masking, and query a grounded Gemini AI assistant.",
+    tech: ["React 19", "TypeScript", "Express", "Firebase", "Gemini AI", "Tesseract.js", "PWA"]
+  },
+  {
+    id: "railsathi",
+    name: "RailSaathi (रेलसाथी)",
+    tagline: "Offline-first smart Indian Railways companion (District Level Conclave — Seva First Innovation Challenge)",
+    description: "Connects suburban and express train passengers with verified platform vendors and onboard hawkers across 6 Indian languages using Room SQLite offline sync and a battery-smart state machine.",
+    tech: ["Kotlin", "Jetpack Compose", "Room SQLite", "Node.js", "TypeScript", "Google Cloud Run"]
+  },
+  {
     id: "stcet-coding-club",
     name: "STCET Coding Club Website",
     tagline: "Official community & event portal for STCET Coding Club",
@@ -160,6 +174,8 @@ export const MAJOR_PROJECTS = [
 ];
 
 export const ACHIEVEMENTS = [
+  "MakeItHappen 2026 (Dept. of CSE & IE(I) Students' Chapter, STCET Kolkata) — 1st Runner-Up (2nd Place) for CIVICBRIDGE",
+  "Seva First Innovation Challenge (Eastern Region, Dec 17, 2026) — Shortlisted for Hooghly District Level Conclave with RailSaathi",
   "Google Solution Challenge 2026 — Global Top 106 Team",
   "Smart India Hackathon (SIH) — Internal Hackathon Qualifier (Top 45 Teams)",
   "Kshitij, IIT Kharagpur (2025) — Top 8 Performer in Summer Web Development Program",
@@ -200,8 +216,8 @@ export const AI_KB_ENTRIES = [
     answer: `Vikash's tech stack:\n• Frontend: React, Next.js, Tailwind CSS, Framer Motion, GSAP / ScrollTrigger, Swiper\n• Backend: Python (FastAPI), Node.js, Express, PostgreSQL (Row Locks & GIST Constraints), MongoDB, Redis, JWT\n• Payment & Cloud: Razorpay SDK & Webhooks, Gemini AI, Docker Compose, Git/GitHub, Vercel\n• Core Languages: JavaScript, Python, C, Java`
   },
   {
-    keys: ["projects", "built", "work", "portfolio", "devtrack", "arynox"],
-    answer: `Notable projects by Vikash:\n• Dexmy EdTech Platform — Full-stack parent dashboard, booking concurrency, and Razorpay payment architecture\n• Arynox LLM — Socratic RAG AI tutor\n• DevTrack V2 — AI developer platform with focus engine & Docker/Postgres\n• CodeBattle Arena — 1v1 competitive coding app\n• Punarchakra / E-BIN — AI e-waste classification\n• Rapid Crisis Response — Emergency app (Google Solution Challenge Top 106)\n• TrustED — SIH document validation (IPFS/Solidity)\n• VAni — Voice-first healthcare AI`
+    keys: ["projects", "built", "work", "portfolio", "devtrack", "arynox", "civicbridge", "railsathi"],
+    answer: `Notable projects by Vikash:\n• CIVICBRIDGE — Multilingual CivicTech PWA with local-first OCR & PII redaction (1st Runner-Up @ IE(I) MakeItHappen 2026)\n• RailSaathi — Offline-first smart Indian Railways companion (Shortlisted for District Conclave @ Seva First Innovation Challenge)\n• Dexmy EdTech Platform — Full-stack parent dashboard, booking concurrency, and Razorpay payment architecture\n• Arynox LLM — Socratic RAG AI tutor\n• DevTrack V2 — AI developer platform with focus engine & Docker/Postgres\n• CodeBattle Arena — 1v1 competitive coding app\n• Punarchakra / E-BIN — AI e-waste classification\n• Rapid Crisis Response — Emergency app (Google Solution Challenge Top 106)\n• TrustED — SIH document validation (IPFS/Solidity)`
   },
   {
     keys: ["devtrack", "dev track"],
@@ -212,8 +228,8 @@ export const AI_KB_ENTRIES = [
     answer: `Arynox LLM is an AI tutoring platform built by Vikash using RAG (Retrieval-Augmented Generation). It guides learners Socratically by asking questions rather than giving direct answers.`
   },
   {
-    keys: ["achievement", "hackathon", "google", "sih", "iit", "award"],
-    answer: `Key achievements:\n1. Google Solution Challenge 2026 — Global Top 106 Team\n2. Smart India Hackathon (SIH) — Internal Hackathon Qualifier (Top 45 Teams)\n3. Summer Web Dev Program, Kshitij IIT Kharagpur (2025) — Top 8 Performer\n4. Dexmy Full-Stack Internship (2026) — Successfully delivered 4 major production modules`
+    keys: ["achievement", "hackathon", "google", "sih", "iit", "award", "iei", "seva", "conclave", "runner"],
+    answer: `Key achievements:\n1. MakeItHappen 2026 (Dept. of CSE & IE(I) Students' Chapter, STCET) — 1st Runner-Up (2nd Place) with CIVICBRIDGE\n2. Seva First Innovation Challenge (Eastern Region, Dec 17, 2026) — Shortlisted for Hooghly District Level Conclave with RailSaathi\n3. Google Solution Challenge 2026 — Global Top 106 Team\n4. Smart India Hackathon (SIH) — Internal Hackathon Qualifier (Top 45 Teams)\n5. Summer Web Dev Program, Kshitij IIT Kharagpur (2025) — Top 8 Performer\n6. Dexmy Full-Stack Internship (2026) — Successfully delivered 4 major production modules`
   },
   {
     keys: ["career", "job", "hire", "available", "target", "roles", "full time", "part time"],

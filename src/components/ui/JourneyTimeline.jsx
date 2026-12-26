@@ -42,7 +42,7 @@ const StoryBentoCard = ({ children, className = '', accent = '' }) => {
 const JourneyBentoBoard = () => {
   const { isDark } = useTheme();
   const [selectedYear, setSelectedYear] = useState('2025-2026');
-  const [showCertModal, setShowCertModal] = useState(false);
+  const [activeCert, setActiveCert] = useState(null);
 
   // Stagger animation on year tab change
   useEffect(() => {
@@ -60,9 +60,9 @@ const JourneyBentoBoard = () => {
   // Lock body scroll and listen for Escape key when certificate modal is open
   useEffect(() => {
     const handleKeyDown = (e) => {
-      if (e.key === 'Escape') setShowCertModal(false);
+      if (e.key === 'Escape') setActiveCert(null);
     };
-    if (showCertModal) {
+    if (activeCert) {
       window.addEventListener('keydown', handleKeyDown);
       document.body.style.overflow = 'hidden';
     }
@@ -70,7 +70,7 @@ const JourneyBentoBoard = () => {
       window.removeEventListener('keydown', handleKeyDown);
       document.body.style.overflow = 'unset';
     };
-  }, [showCertModal]);
+  }, [activeCert]);
 
   // Extract entries for each tab
   const firstYearItem = JOURNEY_TIMELINE.find(item => item.id === 'first-year-hackathon-srey');
@@ -316,7 +316,13 @@ const JourneyBentoBoard = () => {
                   {/* Certificate preview trigger */}
                   <div className="shrink-0 flex flex-col items-center sm:items-start lg:items-end gap-2.5 w-full sm:w-auto">
                     <div
-                      onClick={() => setShowCertModal(true)}
+                      onClick={() => setActiveCert({
+                        title: 'Dexmy Certificate of Completion',
+                        subtitle: '1 (One) Month Internship',
+                        date: '22/08/2026 – 22/09/2026',
+                        image: '/DexmyCertificate.jpeg',
+                        downloadName: 'Vikash_Gupta_Dexmy_Certificate.jpeg',
+                      })}
                       className="group relative cursor-pointer overflow-hidden rounded-2xl border border-white/20 shadow-xl transition-all hover:scale-105 hover:border-emerald-400/50 bg-black/40 p-1.5 w-full max-w-[260px] sm:w-52"
                       title="Click to view full certificate"
                     >
@@ -330,7 +336,13 @@ const JourneyBentoBoard = () => {
                       </div>
                     </div>
                     <button
-                      onClick={() => setShowCertModal(true)}
+                      onClick={() => setActiveCert({
+                        title: 'Dexmy Certificate of Completion',
+                        subtitle: '1 (One) Month Internship',
+                        date: '22/08/2026 – 22/09/2026',
+                        image: '/DexmyCertificate.jpeg',
+                        downloadName: 'Vikash_Gupta_Dexmy_Certificate.jpeg',
+                      })}
                       className="inline-flex items-center justify-center gap-2 px-4 py-2 sm:px-3.5 sm:py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-mono text-xs font-bold transition-all shadow-md active:scale-95 w-full max-w-[260px] sm:w-auto"
                     >
                       <FaAward /> View Certificate
@@ -439,6 +451,154 @@ const JourneyBentoBoard = () => {
                 </div>
               </StoryBentoCard>
             </div>
+
+            {/* ── Achievement 1: IE(I) MakeItHappen 2026 — 1st Runner-Up (CIVICBRIDGE) ── */}
+            <div className="bento-year-card md:col-span-6">
+              <StoryBentoCard accent="#f59e0b" className="h-full">
+                <div className="flex flex-col justify-between h-full gap-5">
+                  <div>
+                    <div className="flex flex-wrap items-center gap-2 mb-3">
+                      <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500/20 text-amber-400 font-mono text-xs font-bold border border-amber-500/30">
+                        <FaTrophy size={12} /> 1st Runner-Up (2nd Place)
+                      </span>
+                      <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/10 dark:bg-white/5 font-mono text-xs text-gray-300 border border-white/10">
+                        Project: CIVICBRIDGE
+                      </span>
+                    </div>
+
+                    <h3 className="font-lexa text-xl sm:text-2xl font-extrabold tracking-tight mb-2">
+                      MakeItHappen 2026 — Departmental Project Competition
+                    </h3>
+                    <p className="font-mono text-xs text-amber-400/90 mb-3">
+                      Dept. of CSE & IE(I) Students' Chapter of CSE, STCET Kolkata
+                    </p>
+                    <p className="font-sans text-xs sm:text-sm leading-relaxed opacity-85">
+                      Awarded <strong>1st Runner-Up</strong> for <strong>CIVICBRIDGE</strong> — a multilingual CivicTech PWA (English, Bengali, Hindi) helping Indian citizens understand public services, prepare document checklists, and redact PII locally with Tesseract.js OCR before grounded Gemini AI guidance.
+                    </p>
+                  </div>
+
+                  <div className="flex flex-col sm:flex-row items-center gap-4 pt-4 border-t border-white/10">
+                    <div
+                      onClick={() => setActiveCert({
+                        title: 'MakeItHappen 2026 — 1st Runner-Up Certificate',
+                        subtitle: 'Dept. of CSE & IE(I) Students\' Chapter, STCET',
+                        date: '2026 · Project: CIVICBRIDGE',
+                        image: '/IEICertificate.jpg',
+                        downloadName: 'Vikash_Gupta_IEI_MakeItHappen_2026.jpg',
+                      })}
+                      className="group relative cursor-pointer overflow-hidden rounded-xl border border-white/20 shadow-lg transition-all hover:scale-105 hover:border-amber-400/50 bg-black/40 p-1 w-full sm:w-40 shrink-0"
+                      title="Click to view certificate"
+                    >
+                      <img
+                        src="/IEICertificate.jpg"
+                        alt="IE(I) MakeItHappen 2026 1st Runner-Up Certificate"
+                        className="w-full h-auto rounded-lg object-cover"
+                      />
+                      <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-1.5 text-white font-mono text-[11px] font-bold rounded-xl">
+                        <FaEye /> View
+                      </div>
+                    </div>
+
+                    <div className="flex flex-wrap gap-2 w-full sm:w-auto">
+                      <button
+                        onClick={() => setActiveCert({
+                          title: 'MakeItHappen 2026 — 1st Runner-Up Certificate',
+                          subtitle: 'Dept. of CSE & IE(I) Students\' Chapter, STCET',
+                          date: '2026 · Project: CIVICBRIDGE',
+                          image: '/IEICertificate.jpg',
+                          downloadName: 'Vikash_Gupta_IEI_MakeItHappen_2026.jpg',
+                        })}
+                        className="inline-flex items-center justify-center gap-2 px-3.5 py-2 rounded-xl bg-amber-600 hover:bg-amber-500 text-white font-mono text-xs font-bold transition-all shadow-md active:scale-95"
+                      >
+                        <FaAward /> View Certificate
+                      </button>
+                      <a
+                        href="https://civicbridge-om27.onrender.com/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 border border-white/15 font-mono text-xs font-bold transition-all"
+                      >
+                        Live Demo <FaExternalLinkAlt size={10} />
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </StoryBentoCard>
+            </div>
+
+            {/* ── Achievement 2: Seva First Innovation Challenge — District Level Conclave (RailSaathi) ── */}
+            <div className="bento-year-card md:col-span-6">
+              <StoryBentoCard accent="#06b6d4" className="h-full">
+                <div className="flex flex-col justify-between h-full gap-5">
+                  <div>
+                    <div className="flex flex-wrap items-center gap-2 mb-3">
+                      <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-cyan-500/20 text-cyan-400 font-mono text-xs font-bold border border-cyan-500/30">
+                        <FaAward size={12} /> Shortlisted · District Conclave
+                      </span>
+                      <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/10 dark:bg-white/5 font-mono text-xs text-gray-300 border border-white/10">
+                        <FaCalendarAlt size={11} className="text-cyan-400" /> 17 Dec 2026
+                      </span>
+                    </div>
+
+                    <h3 className="font-lexa text-xl sm:text-2xl font-extrabold tracking-tight mb-2">
+                      Seva First Innovation Challenge — Eastern Region
+                    </h3>
+                    <p className="font-mono text-xs text-cyan-400/90 mb-3">
+                      Hooghly District Level Conclave · Under Seva Sankalp Abhiyan · Project: RailSaathi
+                    </p>
+                    <p className="font-sans text-xs sm:text-sm leading-relaxed opacity-85">
+                      Shortlisted for the District Level Conclave (Hooghly District, West Bengal) with <strong>RailSaathi</strong> — an offline-first, battery-smart Indian Railways companion connecting passengers and onboard vendors across 6 Indian languages.
+                    </p>
+                  </div>
+
+                  <div className="flex flex-col sm:flex-row items-center gap-4 pt-4 border-t border-white/10">
+                    <div
+                      onClick={() => setActiveCert({
+                        title: 'Seva First Innovation Challenge — District Conclave',
+                        subtitle: 'Hooghly District, West Bengal (Eastern Region)',
+                        date: '17 Dec 2026 · Project: RailSaathi',
+                        image: '/SevaFirstCertificate.jpg',
+                        downloadName: 'Vikash_Gupta_Seva_First_Certificate.jpg',
+                      })}
+                      className="group relative cursor-pointer overflow-hidden rounded-xl border border-white/20 shadow-lg transition-all hover:scale-105 hover:border-cyan-400/50 bg-black/40 p-1 w-full sm:w-40 shrink-0"
+                      title="Click to view certificate"
+                    >
+                      <img
+                        src="/SevaFirstCertificate.jpg"
+                        alt="Seva First Innovation Challenge District Conclave Certificate"
+                        className="w-full h-auto rounded-lg object-cover"
+                      />
+                      <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-1.5 text-white font-mono text-[11px] font-bold rounded-xl">
+                        <FaEye /> View
+                      </div>
+                    </div>
+
+                    <div className="flex flex-wrap gap-2 w-full sm:w-auto">
+                      <button
+                        onClick={() => setActiveCert({
+                          title: 'Seva First Innovation Challenge — District Conclave',
+                          subtitle: 'Hooghly District, West Bengal (Eastern Region)',
+                          date: '17 Dec 2026 · Project: RailSaathi',
+                          image: '/SevaFirstCertificate.jpg',
+                          downloadName: 'Vikash_Gupta_Seva_First_Certificate.jpg',
+                        })}
+                        className="inline-flex items-center justify-center gap-2 px-3.5 py-2 rounded-xl bg-cyan-600 hover:bg-cyan-500 text-white font-mono text-xs font-bold transition-all shadow-md active:scale-95"
+                      >
+                        <FaAward /> View Certificate
+                      </button>
+                      <a
+                        href="https://railsathi-two.vercel.app/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 border border-white/15 font-mono text-xs font-bold transition-all"
+                      >
+                        Live Demo <FaExternalLinkAlt size={10} />
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </StoryBentoCard>
+            </div>
           </div>
         )}
 
@@ -492,14 +652,14 @@ const JourneyBentoBoard = () => {
         {/* Certificate Modal rendered via React Portal directly into document.body */}
         {typeof document !== 'undefined' && createPortal(
           <AnimatePresence>
-            {showCertModal && (
+            {activeCert && (
               <div className="fixed inset-0 z-[999999] flex items-center justify-center p-4 sm:p-6 md:p-8">
                 {/* Full-screen Backdrop with Blur Effect (blurs the page behind) */}
                 <motion.div
                   initial={{ opacity: 0 }}
                   animate={{ opacity: 1 }}
                   exit={{ opacity: 0 }}
-                  onClick={() => setShowCertModal(false)}
+                  onClick={() => setActiveCert(null)}
                   className="absolute inset-0 bg-black/80 backdrop-blur-md"
                 />
 
@@ -519,29 +679,29 @@ const JourneyBentoBoard = () => {
                       </div>
                       <div>
                         <h3 className="font-lexa font-bold text-base sm:text-lg tracking-tight text-white">
-                          Dexmy Certificate of Completion
+                          {activeCert.title}
                         </h3>
-                        <div className="flex items-center gap-2 mt-0.5">
+                        <div className="flex items-center gap-2 mt-0.5 flex-wrap">
                           <span className="font-mono text-xs text-emerald-400 font-medium">
-                            1 (One) Month Internship
+                            {activeCert.subtitle}
                           </span>
                           <span className="w-1 h-1 rounded-full bg-gray-500" />
                           <span className="font-mono text-xs text-gray-300">
-                            22/08/2026 – 22/09/2026
+                            {activeCert.date}
                           </span>
                         </div>
                       </div>
                     </div>
                     <div className="flex items-center gap-2">
                       <a
-                        href="/DexmyCertificate.jpeg"
-                        download="Vikash_Gupta_Dexmy_Certificate.jpeg"
+                        href={activeCert.image}
+                        download={activeCert.downloadName}
                         className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 font-mono text-xs font-bold transition-all shadow-md active:scale-95 text-white"
                       >
                         <FaDownload size={12} /> Download
                       </a>
                       <button
-                        onClick={() => setShowCertModal(false)}
+                        onClick={() => setActiveCert(null)}
                         className="w-9 h-9 rounded-xl flex items-center justify-center text-gray-400 hover:text-white hover:bg-white/10 transition-colors"
                         aria-label="Close"
                       >
@@ -553,8 +713,8 @@ const JourneyBentoBoard = () => {
                   {/* Clean Solid Image Viewport */}
                   <div className="p-4 sm:p-6 overflow-auto flex items-center justify-center bg-[#070a10]">
                     <img
-                      src="/DexmyCertificate.jpeg"
-                      alt="Dexmy Certificate of Completion - Vikash Gupta"
+                      src={activeCert.image}
+                      alt={activeCert.title}
                       className="max-h-[68vh] w-auto rounded-xl shadow-2xl object-contain border border-white/10"
                     />
                   </div>

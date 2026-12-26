@@ -106,6 +106,50 @@ export const projects = [
     // ── GROUP / HACKATHON ─────────────────────────────────────────────────────
 
     {
+        id: "grp-civicbridge",
+        title: "CIVICBRIDGE",
+        description: "Multilingual CivicTech PWA prototype (English, Bengali, Hindi) helping citizens understand public services, prepare document checklists, and redact PII locally before AI-assisted guidance.",
+        longDescription: "CIVICBRIDGE is an independent CivicTech web application and Progressive Web App (PWA) designed to help Indian citizens (starting with West Bengal) understand public services, prepare self-tracked document checklists, extract and translate official forms locally in the browser using Tesseract.js OCR and pdfjs-dist, and ask grounded questions via a server-side Gemini AI assistant.",
+        image: "/CivicBridge.png",
+        category: "Hackathon",
+        techStack: ["React 19", "TypeScript", "Tailwind CSS", "Express", "Firebase", "Gemini AI", "Tesseract.js", "PWA"],
+        demo: "https://civicbridge-om27.onrender.com/",
+        github: null,
+        featured: true,
+        problem: "Citizens struggle with complex government portals, scattered document requirements, language barriers, and privacy risks when uploading sensitive IDs (Aadhaar/PAN) to online tools.",
+        solution: "Built a multilingual (EN/BN/HI) PWA with local-first OCR/PDF extraction and interactive PII redaction in the browser, paired with a grounded Gemini AI assistant that only cites verified knowledge sources.",
+        result: "Awarded 1st Runner-Up (2nd Place) at MakeItHappen 2026 Departmental Project Competition organized by Dept. of CSE & IE(I) Students' Chapter of CSE, STCET Kolkata.",
+        features: [
+            "Multilingual UI & Guidance (English, Bengali, Hindi) via i18next",
+            "Local-first document scanner (pdfjs-dist + Tesseract.js OCR) with interactive PII masking",
+            "Grounded CIVIC AI Assistant retrieving only verified official knowledge chunks",
+            "Installable PWA with offline fallback and personal document checklist tracking",
+            "Role-based Admin & Content Reviewer verification console"
+        ],
+    },
+    {
+        id: "grp-railsathi",
+        title: "RailSaathi (रेलसाथी)",
+        description: "Offline-first, battery-smart Indian Railways companion connecting daily commuters and express travelers with verified platform vendors and onboard hawkers across 6 Indian languages.",
+        longDescription: "RailSaathi is an offline-first Android & Web companion built for Indian Railways' 24M+ daily passengers. It solves the 30-second suburban halt problem by enabling pre-ordering and coach-level coordination with verified platform vendors and onboard hawkers, backed by a battery-smart location state machine and Room SQLite offline sync.",
+        image: "/RailSaathi.png",
+        category: "Hackathon",
+        techStack: ["Kotlin", "Jetpack Compose", "Room SQLite", "TypeScript", "Node.js", "Google Cloud Run"],
+        demo: "https://railsathi-two.vercel.app/",
+        github: "https://github.com/Vortex-16/RailSathi",
+        featured: true,
+        problem: "Suburban trains halt for only 30–45 seconds with no pantry cars; passengers miss refreshments, hawkers wander blind across 15-car rakes, and continuous GPS drains battery in rural dead-zones.",
+        solution: "Engineered an offline-first Kotlin + Jetpack Compose app (and web showcase) with Room SQLite caching, a battery-smart state machine for train tracking, coach-level vendor matching, and 6-language support.",
+        result: "Shortlisted for the District Level Conclave (Hooghly District, West Bengal) in the Seva First Innovation Challenge — Eastern Region (17 Dec 2026).",
+        features: [
+            "Offline-first architecture with Room SQLite local persistence",
+            "Battery-smart train & station state machine for low-connectivity routes",
+            "Real-time coach coordination between passengers and verified hawkers",
+            "Accessible 6-Indian-language interface for daily commuters & senior citizens",
+            "Node.js/TypeScript backend deployed on Google Cloud Run + Vercel web portal"
+        ],
+    },
+    {
         id: "grp-devtrack",
         title: "DevTrack — AI Developer Ecosystem",
         description: "AI-enhanced developer ecosystem designed to bridge the gap between learning and building. Features real-time GitHub repository intelligence, automated security vulnerability audits (Llama 3.3), static complexity hotspot mapping, and learning streak analytics.",

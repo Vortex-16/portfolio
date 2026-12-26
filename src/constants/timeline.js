@@ -159,11 +159,9 @@ export const JOURNEY_TIMELINE = [
     icon: 'briefcase',
     summary: 'Worked as a Web Developer at DEXMY Education, contributing to the development and hardening of an EdTech platform across frontend, backend integration, scheduling, testing, and payment workflows.',
     details: [
-      'Developed and integrated a responsive Parent Dashboard with multi-child management, child switching, class tracking, dynamic course discovery, validation, and role-based access control.',
-      'Improved the booking and teacher-assignment system to handle duplicate bookings, race conditions, overlapping schedules, timezone consistency, teacher availability, authorization, and database-level integrity.',
-      'Integrated the existing Node.js/Express Testing service with DexMy’s FastAPI-based application while preserving the existing PostgreSQL architecture, implementing Test Creator roles, authentication/authorization integration, dashboards, and student testing flows.',
-      'Audited and hardened the payment and package-purchase architecture, strengthening server-side payment validation, webhook handling, idempotency, duplicate-processing protection, transaction safety, package activation, and student/admin payment synchronization.',
-      'Focused on production reliability through backend validation, secure authorization, automated testing, edge-case handling, API integration, database integrity, and maintainable Git/PR workflows.',
+      'Worked as a Web Developer at DEXMY Education (22/08/2026 – 22/09/2026), contributing to the development and hardening of an EdTech platform across frontend, backend integration, scheduling, testing, and payment workflows.',
+      'Shortlisted for the District Level Conclave (Hooghly District, West Bengal) in the Seva First Innovation Challenge – Eastern Region (17 Dec 2026) with RailSaathi, an offline-first smart Indian Railways commuter & vendor companion.',
+      'Awarded 1st Runner-Up (2nd Place) at "MakeItHappen 2026: Turning Engineering Ideas into Working Reality", the Departmental Project Competition organized by Dept. of CSE in association with IE(I) Students\' Chapter of CSE, STCET Kolkata, for CIVICBRIDGE.',
     ],
     keyAreas: [
       'React Development',
@@ -183,8 +181,8 @@ export const JOURNEY_TIMELINE = [
     ],
     highlights: [
       'Web Developer @ Dexmy Education',
-      '1-Month Internship (Completed)',
-      'EdTech Platform Hardening',
+      '1st Runner-Up · IE(I) MakeItHappen 2026',
+      'District Conclave · Seva First Innovation Challenge',
     ],
   },
 ];
